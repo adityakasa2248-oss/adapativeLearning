@@ -1,0 +1,6 @@
+{
+  "name": "Scholara Adaptive Learning",
+  "description": "Multi-subject adaptive intelligent learning system with Bayesian Knowledge Tracing, Expected Information Gain selection, teacher approval workflow, AI question generation from reference materials, and strict no-repetition question cycles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
